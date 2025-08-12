@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36310.24 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Ejercicio_Videojuego", "Ejercicio_Videojuego\Ejercicio_Videojuego.csproj", "{4E1C9063-34C6-4AF3-8045-97D69616B65B}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Clase_Videojuego", "Clase_Videojuego\Clase_Videojuego.csproj", "{491D6303-2C58-4E6D-AB50-B99870D52D7A}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{4E1C9063-34C6-4AF3-8045-97D69616B65B}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{4E1C9063-34C6-4AF3-8045-97D69616B65B}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{4E1C9063-34C6-4AF3-8045-97D69616B65B}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{4E1C9063-34C6-4AF3-8045-97D69616B65B}.Release|Any CPU.Build.0 = Release|Any CPU
+		{491D6303-2C58-4E6D-AB50-B99870D52D7A}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{491D6303-2C58-4E6D-AB50-B99870D52D7A}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{491D6303-2C58-4E6D-AB50-B99870D52D7A}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{491D6303-2C58-4E6D-AB50-B99870D52D7A}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {657635C3-F4AC-4BAE-AF79-8DB978561A3F}
+	EndGlobalSection
+EndGlobal
